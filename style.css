@@ -1,0 +1,319 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+body{
+    background-color: hsl(243, 96%, 9%);
+    margin: 0px 120px;
+    font-family: "DM Sans";
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    padding: 24px 0px;
+}
+
+.btn-1, .btn-3{
+    display: flex;
+    gap: 8px;
+    background-color: hsl(243, 23%, 30%);
+    border-radius: 10px;
+    padding: 10px 15px;
+    color: hsl(0, 0%, 100%);
+    border: none;
+    align-items: center;
+    height: 35px;
+    cursor: pointer;
+}
+
+.btn-2{
+    background-color: hsl(233, 67%, 56%);
+    padding: 10px 20px;
+    border-radius: 10px;
+    color: hsl(0, 0%, 100%);
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.input-container{
+    background: hsl(243, 27%, 20%);
+    border: none;
+    border-radius: 10px;
+    padding: 10px 15px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+input{
+    background: hsl(243, 27%, 20%);
+    border: none;
+    border-radius: 10px;
+    padding: 5px 10px;
+    font-size: 16px;
+    color: hsl(0, 0%, 100%);
+    width: 380px;
+}
+
+h1{
+    font-family: "Bricolage Grotesque";
+    font-size: 40px;
+    font-weight: 800;
+    text-align: center;
+    color: hsl(0, 0%, 100%);
+}
+
+h2{
+    font-size: 30px;
+    font-weight: 500;
+    color: hsl(0, 0%, 100%);
+    margin: 0px;
+}
+
+h3{
+    color: hsl(0, 0%, 100%);
+    font-size: 16px;
+}
+
+h4{
+    color: hsl(0, 0%, 100%);
+    font-size: 15px;
+    margin: 5px;
+}
+
+p{
+    font-size: 14px;
+    color: hsl(240, 6%, 70%);
+    margin: 5px;
+}
+
+.temperature{
+    display: flex;
+    align-items: center;
+    font-family: "DM Sans";
+    font-size: 65px;
+    font-style: italic;
+    font-weight: 800;
+    color: hsl(0, 0%, 100%);
+    gap: 15px;
+}
+
+.main-icon{
+    width: 100px;
+}
+
+.icon-1{
+    width: 40px;
+    height: 40px;
+}
+
+.icon-2{
+    width: 50px;
+    height: 50px;
+}
+
+.welcome-sec{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.search-bar{
+    display: flex;
+    gap: 10px;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    grid-template-rows: 250px auto auto;
+    grid-template-areas: 
+    "display display display-4"
+    "display-2 display-2 display-4"
+    "display-3 display-3 display-4";
+    gap: 25px;
+    margin: auto;
+    width: 90%;
+}
+
+.display{
+    grid-area: display;
+    background-image: url(assets/images/bg-today-large.svg);
+    background-repeat: no-repeat;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 15px;
+    align-items: center;
+}
+
+.display-4{
+    grid-area: display-4;
+    background-color: hsl(243, 27%, 20%);
+    padding: 15px;
+    border-radius: 10px;
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    gap: 10px;
+}
+
+.d2-heading{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.d2right{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.d2box{
+    display: flex;
+    background-color: hsl(243, 23%, 24%);
+    border: 1px solid hsl(243, 23%, 30%);
+    border-radius: 10px;
+    justify-content: space-between;
+    margin-top: 10px;
+    padding: 5px 15px;
+    height: 41px;
+    align-items: center;
+}
+
+.display-2{
+    grid-area: display-2;
+    display: flex;
+    justify-content: space-between;
+}
+
+.d3box{
+    display: flex;
+    flex-direction: column;
+    background-color: hsl(243, 23%, 24%);
+    border: 1px solid hsl(243, 23%, 30%);
+    border-radius: 10px;
+    justify-content: center;
+    margin-top: 10px;
+    padding: 5px 15px;
+    align-items: left;
+    width: 125px;
+    gap: 15px;
+}
+
+
+.d4-box{
+    display: flex;
+    flex-direction: column;
+    background-color: hsl(243, 23%, 24%);
+    border: 1px solid hsl(243, 23%, 30%);
+    border-radius: 10px;
+    margin-top: 10px;
+    padding: 5px 10px;
+    align-items: center;
+    width: 68px;
+}
+
+.display-3{
+    grid-area: display-3;
+}
+
+.temp-fluct{
+    display: flex;
+    gap: 10px;
+}
+
+.d4-container{
+    display: flex;
+    gap: 15px;
+}
+
+@media (max-width:700px){
+    body{
+        margin: 24px;
+    }
+
+    .search-bar {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .container{
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+        "display"
+        "display-2"
+        "display-3"
+        "display-4";
+        width: 100%;
+    }
+
+    .welcome-sec{
+        align-items: normal;
+    }
+
+    .display{
+        background-image: url(assets/images/bg-today-small.svg);
+        width: 230px;
+        flex-direction: column;
+        align-content: center;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .main-icon{
+        margin-left: -10px;
+    }
+
+    .display-2 {
+      grid-area: display-2;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      width: fit-content;
+      gap: 15px;
+    }
+
+    .d3box{
+        width: 100px;
+    }
+
+    .d4-box{
+        width: 65px;
+        margin-top: 0%;
+    }
+
+    
+   .d4-container {
+       display: grid;
+       grid-template-columns: 1fr 1fr 1fr;
+       gap: 10px;
+}
+
+    .display-4{
+        max-width: 250px;
+    }
+
+    .btn-2{
+        padding: 15px;
+    }
+
+    h1{
+        padding: 0px 10px;
+    }
+
+    .logo{
+        width: 150px;
+    }
+
+    .btn-1, .btn-3{
+        padding: 10px;
+    }
+}
+
+    .attribution { font-size: 11px; text-align: center; margin-top: 20px; color: hsl(0, 0%, 100%);}
+    .attribution a { color: hsl(228, 60%, 51%); }

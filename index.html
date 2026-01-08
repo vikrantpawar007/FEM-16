@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Weather app</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <div class="header">
+    <img src="assets/images/logo.svg" alt="logo" class="logo">
+    <button class="btn-1"><img src="assets/images/icon-units.svg" alt="">Units<img src="assets/images/icon-dropdown.svg" alt=""></button>
+  </div>
+
+  <div class="welcome-sec">
+    <h1>How's the sky looking today?</h1>
+    <div class="search-bar">
+      <div class="input-container">
+        <img src="assets/images/icon-search.svg" alt="">
+        <input type="text" placeholder="Search for a city, e.g., New York" class="search">
+      </div>  
+      <button class="btn-2">Search</button>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="display">
+      <div class="text">
+        <h2>Berlin, Germany</h2>
+        <p>Tuesday, Aug 5, 2025</p>
+      </div>
+      <div class="temperature">
+        <img src="assets/images/icon-sunny.webp" class="main-icon">
+        <div class="degree">68°</div>
+      </div>
+    </div>
+    <div class="display-4">
+      <div class="d2-heading">
+        <h3>Hourly forecast</h3>
+        <button class="btn-3">Tuesday<img src="assets/images/icon-dropdown.svg" alt=""></button>
+      </div>
+      <div class="d2box">
+        <div class="d2right">
+          <img src="assets/images/icon-overcast.webp" class="icon-1" alt="">
+          <h3>3 PM</h3>
+        </div>  
+        <p>68°</p>
+      </div>
+      <div class="d2box">
+        <div class="d2right">
+          <img src="assets/images/icon-partly-cloudy.webp" class="icon-1" alt="">
+          <h3>4 PM</h3>
+        </div>  
+        <p>68°</p>
+      </div> 
+      <div class="d2box">
+        <div class="d2right">
+          <img src="assets/images/icon-sunny.webp" class="icon-1" alt="">
+          <h3>5 PM</h3>
+        </div>  
+        <p>68°</p>
+      </div>
+      <div class="d2box">
+        <div class="d2right">
+          <img src="assets/images/icon-partly-cloudy.webp" class="icon-1" alt="">
+          <h3>6 PM</h3>
+        </div>
+        <p>66°</p>
+      </div>   
+      <div class="d2box">
+        <div class="d2right">
+          <img src="assets/images/icon-snow.webp" class="icon-1" alt="">
+          <h3>7 PM</h3>
+        </div>  
+        <p>66°</p>
+      </div> 
+      <div class="d2box">
+        <div class="d2right">
+          <img src="assets/images/icon-fog.webp" class="icon-1" alt="">
+          <h3>8 PM</h3>
+        </div> 
+        <p>64°</p>
+      </div>  
+      <div class="d2box">
+        <div class="d2right">
+          <img src="assets/images/icon-snow.webp" class="icon-1" alt="">
+          <h3>9 PM</h3>
+        </div>  
+        <p>63°</p>
+      </div> 
+      <div class="d2box">
+        <div class="d2right">
+          <img src="assets/images/icon-overcast.webp" class="icon-1" alt="">
+          <h3>10 PM</h3>
+        </div>  
+        <p>63°</p>
+      </div>      
+    </div>
+
+    <div class="display-2">
+      <div class="d3box">
+        <p>Feels Like</p>
+        <h2>64°</h2>
+      </div>
+      <div class="d3box">
+        <p>Humidity</p>
+        <h2>46%</h2>
+      </div> 
+      <div class="d3box">
+        <p>Wind</p>
+        <h2>9 mph</h2>
+      </div>
+      <div class="d3box">
+        <p>Precipitation</p>
+        <h2>0 in</h2>
+      </div>  
+    </div>
+
+    <div class="display-3">
+      <h3>Daily forecast</h3>
+      
+      <div class="d4-container">
+      <div class="d4-box">
+        <h4>Tue</h4>
+        <img src="assets/images/icon-rain.webp" alt="" class="icon-2">
+        <div class="temp-fluct">
+          <p>68°</p>
+          <p>57°</p>
+        </div>
+      </div>  
+
+      <div class="d4-box">
+        <h4>Wed</h4>
+        <img src="assets/images/icon-drizzle.webp" alt="" class="icon-2">
+        <div class="temp-fluct">
+          <p>68°</p>
+          <p>57°</p>
+        </div>
+      </div>
+
+      <div class="d4-box">
+        <h4>Thu</h4>
+        <img src="assets/images/icon-sunny.webp" alt="" class="icon-2">
+        <div class="temp-fluct">
+          <p>68°</p>
+          <p>57°</p>
+        </div>
+      </div>
+
+      <div class="d4-box">
+        <h4>Fri</h4>
+        <img src="assets/images/icon-partly-cloudy.webp" alt="" class="icon-2">
+        <div class="temp-fluct">
+          <p>68°</p>
+          <p>57°</p>
+        </div>
+      </div>
+
+      <div class="d4-box">
+        <h4>Sat</h4>
+        <img src="assets/images/icon-storm.webp" alt="" class="icon-2">
+        <div class="temp-fluct">
+          <p>68°</p>
+          <p>57°</p>
+        </div>
+      </div>
+
+      <div class="d4-box">
+        <h4>Sun</h4>
+        <img src="assets/images/icon-snow.webp" alt="" class="icon-2">
+        <div class="temp-fluct">
+          <p>68°</p>
+          <p>57°</p>
+        </div>
+      </div>
+
+      <div class="d4-box">
+        <h4>Mon</h4>
+        <img src="assets/images/icon-fog.webp" alt="" class="icon-2">
+        <div class="temp-fluct">
+          <p>68°</p>
+          <p>57°</p>
+        </div>
+      </div>
+      </div>
+      </div>
+  </div>
+
+
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Vikrant Pawar</a>.
+  </div>
+</body>
+</html>
